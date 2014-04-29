@@ -2,6 +2,14 @@
 
 Uma ferramenta independente para auxiliar jogadores de Tribal Wars.
 
+Ela conta com diversas funcionalidades:
+- Calculadora de tempo de recrutamento
+- Calculadora de informações de exército
+- Calculadora de pontos e população disponível
+- Caculadora de distância
+- Calculadora de OD
+- Simluador de batalha
+
 ## Conteúdo
 
 - [Ferramentas](#ferramentas)
