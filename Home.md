@@ -10,6 +10,8 @@ Ela conta com diversas funcionalidades:
 - Calculadora de OD
 - Simluador de batalha
 
+[Screenshots](https://github.com/AvatarHurden/Calculadoras-Tribal-Wars/wiki/Screenshots)
+
 ## Conteúdo
 
 - [Ferramentas](#ferramentas)
