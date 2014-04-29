@@ -1,6 +1,6 @@
 # Screenshots
 
-Essa página contém screenshots para exemplo do funcionamento de Tribal Wars Engine.
+Essa página contém screenshots do funcionamento de Tribal Wars Engine.
 
 ## Conteúdo
   - [Seleção de Mundo](#sele%C3%A7%C3%A3o-de-mundo)    
