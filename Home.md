@@ -1,3 +1,13 @@
-Welcome to the Calculadoras-Tribal-Wars wiki!
+# Tribal Wars Engine
 
-[Download](https://github.com/AvatarHurden/Calculadoras-Tribal-Wars/releases/download/1.0/TribalWars.jar)
+Uma ferramenta independente para auxiliar jogadores de Tribal Wars.
+
+## Conteúdo
+
+- [Ferramentas](#ferramentas)
+    - [Tempo de Recrutamento](#tempo de recrutamento)
+
+#Ferramentas
+###Tempo de Recrutamento
+
+Teste
