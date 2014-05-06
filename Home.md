@@ -10,11 +10,11 @@ http://avatarhurden.github.io/Tribal-Wars-Engine/
 
 -   [Geral](#Geral)
 -   [Ferramentas](#Ferramentas)
-    -   [Tempo de Recruta](#Tempo de Recruta)
-    -   [Informações de Exército](#Informações de Exército)
-    -   [Cálculo de Pontos](#Cálculo de Pontos)
-    -   [Cálculo de Distância](#Cálculo de Distância)
-    -   [Cálculo de OD](#Cálculo de OD)
+    -   [Tempo de Recruta](#Tempo-de-Recruta)
+    -   [Informações de Exército](#Informações-de-Exército)
+    -   [Cálculo de Pontos](#Cálculo-de-Pontos)
+    -   [Cálculo de Distância](#Cálculo-de-Distância)
+    -   [Cálculo de OD](#Cálculo-de-OD)
     -   [Simulador](#Simulador)
 
 ## Geral
@@ -66,7 +66,7 @@ coisas.
 <p align = "center">
 [[http://i.imgur.com/UMgsHrS.png | height = 400px ]]
 </p>
-<p align = "center"><a href="#Tribal Wars Engine">Topo</a></p>
+<p align = "center"><a href="#Tribal-Wars-Engine">Topo</a></p>
 ### Cálculo de Pontos
 
 Essa ferramenta calcula a pontuação de uma aldeia dados os níveis de
