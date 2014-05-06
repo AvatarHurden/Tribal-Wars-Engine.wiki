@@ -51,6 +51,7 @@ levará para reconstruir as tropas perdidas.
 <p align = "center">
 [[http://i.imgur.com/v6TkIcz.png | height = 400px ]]
 </p>
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
 ### Informações de Exército
 
 Essa ferramenta mostra diversas informações sobre um exército. As
@@ -79,6 +80,7 @@ população ocupada por edifícios.
 <p align = "center">
 [[http://i.imgur.com/Rwu6u6M.png | height = 400px ]]
 </p>
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
 ### Cálculo de Distância
 
 Essa ferramenta calcula o tempo de deslocamento entre duas aldeias,
@@ -90,6 +92,7 @@ para planejar ataques ou enviar apoio com precisão.
 <p align = "center">
 [[http://i.imgur.com/5DJEaJL.png | height = 400px ]]
 </p>
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
 ### Cálculo de OD
 
 Essa ferramenta calcula o OD ganho ao derrotar um certo número de
@@ -101,6 +104,7 @@ um exército.
 <p align = "center">
 [[http://i.imgur.com/qC1eW8y.png | height = 400px ]]
 </p>
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
 ### Simulador
 
 Essa ferramenta simula uma batalha entre dois exércitos. Assim como a do
@@ -113,3 +117,4 @@ aldeias, entre outras coisas.
 <p align = "center">
 [[http://i.imgur.com/BH1yywf.png | height = 400px ]]
 </p>
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
