@@ -48,7 +48,9 @@ Ela é útil para planejar aldeias, permitindo o jogador a descobrir
 quanto tempo será necessário para deixar a aldeia completa de tropas.
 Também pode ajudar a planejar ataques, sabendo quanto tempo o inimigo
 levará para reconstruir as tropas perdidas.
+<p align = "center">
 [[http://i.imgur.com/v6TkIcz.png | height = 400px ]]
+</p>
 ### Informações de Exército
 
 Essa ferramenta mostra diversas informações sobre um exército. As
@@ -61,7 +63,10 @@ diversas situações. Entre elas estão: descobrir a força de um exército
 inimigo, para saber qual a melhor configuração de tropas para enviar;
 descobrir o custo de um exército; calcular o saque total, entre outras
 coisas.
-
+<p align = "center">
+[[http://i.imgur.com/UMgsHrS.png | height = 400px ]]
+</p>
+<p align = "center"><a href="#Tribal Wars Engine">Topo</a></p>
 ### Cálculo de Pontos
 
 Essa ferramenta calcula a pontuação de uma aldeia dados os níveis de
@@ -71,7 +76,9 @@ ocupam e a população disponível para tropas.
 A ferramenta pode ser utilizada para planejar construções de aldeias,
 testando construções com mesmos pontos ou para tentar minimizar a
 população ocupada por edifícios.
-
+<p align = "center">
+[[http://i.imgur.com/Rwu6u6M.png | height = 400px ]]
+</p>
 ### Cálculo de Distância
 
 Essa ferramenta calcula o tempo de deslocamento entre duas aldeias,
@@ -80,7 +87,9 @@ cabendo ao jogador saber qual é a unidade mais lenta de seu exército.
 
 Por usar a fórmula exata do Tribal Wars, é possível usar a ferramenta
 para planejar ataques ou enviar apoio com precisão.
-
+<p align = "center">
+[[http://i.imgur.com/5DJEaJL.png | height = 400px ]]
+</p>
 ### Cálculo de OD
 
 Essa ferramenta calcula o OD ganho ao derrotar um certo número de
@@ -89,7 +98,9 @@ unidade e o total.
 
 Sua principal função é descobrir qual o OD que será ganho após derrotar
 um exército.
-
+<p align = "center">
+[[http://i.imgur.com/qC1eW8y.png | height = 400px ]]
+</p>
 ### Simulador
 
 Essa ferramenta simula uma batalha entre dois exércitos. Assim como a do
@@ -99,3 +110,6 @@ perdidas para cada lado.
 
 Ela é útil para testar configurações de exércitos, simular limpagem de
 aldeias, entre outras coisas.
+<p align = "center">
+[[http://i.imgur.com/BH1yywf.png | height = 400px ]]
+</p>
