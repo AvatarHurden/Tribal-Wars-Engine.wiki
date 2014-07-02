@@ -36,7 +36,6 @@ teste de estratégias entre as ferramentas.
 ## Ferramentas
 
 Abaixo estão os resumos de funcionalidade e uso de cada ferramenta.
-Para instruções completas de uso, ver a página de [tutoriais](https://github.com/AvatarHurden/Tribal-Wars-Engine/wiki/Tutoriais).
 
 ### Tempo de Recruta
 
