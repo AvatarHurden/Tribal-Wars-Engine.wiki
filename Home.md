@@ -17,6 +17,11 @@ http://avatarhurden.github.io/Tribal-Wars-Engine/
     -   [Cálculo de OD](#cálculo-de-od)
     -   [Simulador](#simulador)
     -   [Assistente de Saque](#assistente-de-saque)
+-  [Funcionalidades](#funcionalidades)
+    -   [Seleção de Mundo](#seleção-de-mundo)
+    -   [Modelos de Tropas](#modelos-de-tropas)
+    -   [Modelos de Aldeias](#modelos-de-aldeias)
+
 
 ## Geral
 
@@ -127,3 +132,37 @@ Ela é útil para dividir melhor as tropas entre saques, maximizando a eficiênc
 [[http://i.imgur.com/e27VUWQ.png | height = 400px ]]
 </p>
 <p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
+
+## Funcionalidades
+
+Tribal Wars Engine possui diversas opções de configurações que auxiliam o uso de suas ferramentas, e abaixo haverá uma explicação sobre cada uma.
+
+### Seleção de Mundo
+
+Como cada mundo possui configurações diferentes (velocidade de jogo, unidades disponíveis, etc), é possível escolher para qual mundo as ferramentas estarão configuradas. Além disso, é possível editar a lista de mundos, adicionando, deletando ou modificando os mundos disponíveis.
+
+<p align = "center">
+<img hspace="20" height="400" src="http://i.imgur.com/8Rl9yWn.png"> <img height="400" src="http://i.imgur.com/peOix8G.png">
+</p>
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
+
+### Modelos de Tropas
+
+Para facilitar a integração entre as ferramentas, é possível salvar configurações de tropas. Abaixo é possível ver, no topo da imagem, o local onde ocorre a seleção, edição ou criação de modelos de tropas. 
+
+<img hspace="20" height="400" src="http://i.imgur.com/Fz19Pkb.png">
+
+Para utilizar modelos salvos, basta clicar na flecha para baixo e selecionar qual modelo deseja. Após isso, as tropas serão colocadas no seu local adequado. Para criar um novo modelo, é preciso clicar na engrenagem, que irá abrir a página de edição. Lá, é possível editar, criar ou deletar modelos.
+
+<img hspace="20" height="400" src="http://i.imgur.com/FCXJKpl.png">
+
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
+
+### Modelos de Aldeias
+
+Modelos de aldeias funcionam de forma similar aos modelos de tropas. Elas contém informações sobre o nome da aldeia, suas coordenadas e os níveis de seus edifícios. Assim, é possível criar um modelo de uma aldeia completa e utilizá-lo, por exemplo, tanto na ferramenta de distância quanto na de pontos. 
+
+Cada modelo contém informações sobre todos os edifícios, então é possível utilizar o mesmo modelo para mundos com configurações diferentes (por exemplo, mundos com academia de 1 ou 3 níveis).
+
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
+
