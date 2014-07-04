@@ -142,7 +142,7 @@ Tribal Wars Engine possui diversas opções de configurações que auxiliam o us
 Como cada mundo possui configurações diferentes (velocidade de jogo, unidades disponíveis, etc), é possível escolher para qual mundo as ferramentas estarão configuradas. Além disso, é possível editar a lista de mundos, adicionando, deletando ou modificando os mundos disponíveis.
 
 <p align = "center">
-<img hspace="20" height="400" src="http://i.imgur.com/8Rl9yWn.png"> <img height="400" src="http://i.imgur.com/peOix8G.png">
+<img hspace="10" height="400" src="http://i.imgur.com/8Rl9yWn.png"> <img height="400" src="http://i.imgur.com/peOix8G.png">
 </p>
 <p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
 
