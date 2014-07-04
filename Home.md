@@ -16,6 +16,7 @@ http://avatarhurden.github.io/Tribal-Wars-Engine/
     -   [Cálculo de Distância](#cálculo-de-distância)
     -   [Cálculo de OD](#cálculo-de-od)
     -   [Simulador](#simulador)
+    -   [Assistente de Saque](#assistente-de-saque)
 
 ## Geral
 
@@ -115,5 +116,14 @@ Ela é útil para testar configurações de exércitos, simular limpagem de
 aldeias, entre outras coisas.
 <p align = "center">
 [[http://i.imgur.com/BH1yywf.png | height = 400px ]]
+</p>
+<p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
+### Assistente de Saque
+
+Essa ferramenta permite calcular o intervalo ideal entre saques, dados os níveis dos edifícios da aldeia a ser saqueada e as tropas enviadas. Também é possível descobrir o momento ideal para enviar um ataque, dado o horário de chegada do último e os recursos que sobraram na aldeia. Caso você esteja enviando mais tropas do que o necessário para saquear todos os recursos, a ferramenta sugere a quantidade ideal de tropas a enviar.
+
+Ela é útil para dividir melhor as tropas entre saques, maximizando a eficiência e ajudando a manter muitas farms de forma equilibrada. Também é possível planejar um único ataque para saquear. 
+<p align = "center">
+[[http://i.imgur.com/e27VUWQ.png | height = 400px ]]
 </p>
 <p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
