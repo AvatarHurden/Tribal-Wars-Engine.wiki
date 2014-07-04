@@ -89,13 +89,12 @@ população ocupada por edifícios.
 ### Cálculo de Distância
 
 Essa ferramenta calcula o tempo de deslocamento entre duas aldeias,
-dadas as suas coordenadas. São mostrados o tempo para cada unidade,
-cabendo ao jogador saber qual é a unidade mais lenta de seu exército.
+dadas as suas coordenadas e as unidades enviadas. Além disso, é possível informar o horário de envio do ataque para descobrir o horário de chegada ou vice-versa, servindo também como planejador de ataques ou apoios.
 
 Por usar a fórmula exata do Tribal Wars, é possível usar a ferramenta
 para planejar ataques ou enviar apoio com precisão.
 <p align = "center">
-[[http://i.imgur.com/5DJEaJL.png | height = 400px ]]
+[[http://i.imgur.com/x7qCFu9.png | height = 400px ]]
 </p>
 <p align = "center"><a href="#tribal-wars-engine">Topo</a></p>
 ### Cálculo de OD
