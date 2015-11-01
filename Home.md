@@ -23,7 +23,7 @@ http://avatarhurden.github.io/Tribal-Wars-Engine/
     -   [Modelos de Aldeias](#modelos-de-aldeias)
 
 
-## Geral
+## Geral(s)
 
 Esse programa foi desenvolvido com o intuito de auxiliar jogadores de
 Tribal Wars, oferecendo funcionalidades para planejar e testar diversas
